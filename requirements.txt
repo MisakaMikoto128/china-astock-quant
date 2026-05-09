@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+akshare>=1.18
+baostock>=0.8
+backtrader>=1.9.78
+pyarrow>=14
+pytest>=7
+# Optional live trading:
+# xtquant  # for QMT (manual install from broker portal)
+# easytrader  # for GUI fallback

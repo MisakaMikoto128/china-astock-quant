@@ -1,0 +1,63 @@
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+*.cover
+
+# Pytest junit output (contains absolute paths + hostnames)
+reports/pytest_*.xml
+
+# Cached market data (multi-GB; user re-downloads)
+data/raw/
+data/processed/
+data/*.log
+data/.gitkeep
+
+# Reports — keep curated outputs, exclude scratch
+reports/smoke.*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS
+desktop.ini
+
+# Local secrets (just in case)
+.env
+.env.*
+*.local
+
+# easytrader / QMT runtime artifacts
+*.pkl
+positions.json
+account.json
+
+# Ralph-loop local state
+.claude/
